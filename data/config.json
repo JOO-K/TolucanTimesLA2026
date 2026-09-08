@@ -36,6 +36,18 @@
   },
   "publications": [
     {
+      "title": "September 2026 Issue",
+      "calameoUrl": "https://www.calameo.com/read/0077054131c138c30cf77",
+      "coverImage": "https://i.imgur.com/sUfP2ai.jpeg",
+      "artist": "Christopher Higginson"
+    },
+    {
+      "title": "August 2026 Issue",
+      "calameoUrl": "https://www.calameo.com/read/007705413193600c04422",
+      "coverImage": "https://i.imgur.com/IivY28g.jpeg",
+      "artist": "Trina Hines"
+    },
+    {
       "title": "July 2026 Issue",
       "calameoUrl": "https://www.calameo.com/read/00770541318f61bbdcc4d",
       "coverImage": "https://i.imgur.com/a0Ly7d0.jpeg",
@@ -52,18 +64,6 @@
       "calameoUrl": "https://www.calameo.com/read/007705413422ef13411cb",
       "coverImage": "https://i.imgur.com/a4o8xZI.png",
       "artist": "Frankie Campanella"
-    },
-    {
-      "title": "April 2026 Issue",
-      "calameoUrl": "https://www.calameo.com/read/0077054138837c7b3631c",
-      "coverImage": "https://i.imgur.com/aaDlzwx.jpeg",
-      "artist": "Trina Hines"
-    },
-    {
-      "title": "March 2026 Issue",
-      "calameoUrl": "https://www.calameo.com/read/0077054136029c367b8f5",
-      "coverImage": "https://i.imgur.com/HOcbNWp.png",
-      "artist": "Christopher Higginson"
     }
   ],
   "calameoAccountUrl": "https://www.calameo.com/accounts/7705413",
