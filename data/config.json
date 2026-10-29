@@ -22,12 +22,8 @@
   ],
   "events": [
     {
-      "date": "Jun 18",
-      "title": "Toluca Lake Farmers Market"
-    },
-    {
-      "date": "July 4",
-      "title": "America 250 - Sweetsalt and The Tolucan Times"
+      "date": "Nov 22",
+      "title": "Toluca Lake Turkey Trot and Fall Festival"
     }
   ],
   "spotlight": {
@@ -35,6 +31,18 @@
     "text": "Every issue we highlight someone doing something wonderful in our community. Know someone who deserves the spotlight? Let us know."
   },
   "publications": [
+    {
+      "title": "November 2026 Issue",
+      "calameoUrl": "https://www.calameo.com/read/0077054139f19cd3b5391",
+      "coverImage": "https://i.imgur.com/PuiH9uy.jpeg",
+      "artist": "Trina Hines"
+    },
+    {
+      "title": "October 2026 Issue",
+      "calameoUrl": "https://www.calameo.com/read/007705413574490d40ec4",
+      "coverImage": "https://i.imgur.com/JWOAy2w.jpeg",
+      "artist": "Dave Lowe"
+    },
     {
       "title": "September 2026 Issue",
       "calameoUrl": "https://www.calameo.com/read/0077054131c138c30cf77",
@@ -52,18 +60,6 @@
       "calameoUrl": "https://www.calameo.com/read/00770541318f61bbdcc4d",
       "coverImage": "https://i.imgur.com/a0Ly7d0.jpeg",
       "artist": "Christopher Higginson"
-    },
-    {
-      "title": "June 2026 Issue",
-      "calameoUrl": "https://www.calameo.com/read/0077054137fcf3c357b97",
-      "coverImage": "https://i.imgur.com/xgiZlLr.jpeg",
-      "artist": "Artour Banjov"
-    },
-    {
-      "title": "May 2026 Issue",
-      "calameoUrl": "https://www.calameo.com/read/007705413422ef13411cb",
-      "coverImage": "https://i.imgur.com/a4o8xZI.png",
-      "artist": "Frankie Campanella"
     }
   ],
   "calameoAccountUrl": "https://www.calameo.com/accounts/7705413",
