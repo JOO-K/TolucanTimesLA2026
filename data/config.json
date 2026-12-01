@@ -6,13 +6,14 @@
   },
   "slogan": "",
   "featuredIds": [
-    "article_12",
+    "article_16",
+    "article_15",
+    "article_17",
     "article_11",
-    "article_06",
-    "article_07",
-    "article_04"
+    "article_12"
   ],
   "issues": [
+    "December 2026",
     "July 2026",
     "June 2026",
     "April 2026",
@@ -31,6 +32,12 @@
     "text": "Every issue we highlight someone doing something wonderful in our community. Know someone who deserves the spotlight? Let us know."
   },
   "publications": [
+    {
+      "title": "December 2026 Issue",
+      "calameoUrl": "https://www.calameo.com/read/007705413e26d1d5378a0",
+      "coverImage": "https://i.imgur.com/9UR9b2U.png",
+      "artist": "Campy"
+    },
     {
       "title": "November 2026 Issue",
       "calameoUrl": "https://www.calameo.com/read/0077054139f19cd3b5391",
@@ -54,12 +61,6 @@
       "calameoUrl": "https://www.calameo.com/read/007705413193600c04422",
       "coverImage": "https://i.imgur.com/IivY28g.jpeg",
       "artist": "Trina Hines"
-    },
-    {
-      "title": "July 2026 Issue",
-      "calameoUrl": "https://www.calameo.com/read/00770541318f61bbdcc4d",
-      "coverImage": "https://i.imgur.com/a0Ly7d0.jpeg",
-      "artist": "Christopher Higginson"
     }
   ],
   "calameoAccountUrl": "https://www.calameo.com/accounts/7705413",
